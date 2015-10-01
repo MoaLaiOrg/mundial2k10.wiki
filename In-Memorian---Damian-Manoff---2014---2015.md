@@ -7,4 +7,5 @@ Vamooooo
 
 salud !
 
+(click)
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/M9BNoNFKCBI/0.jpg)](http://www.youtube.com/watch?v=M9BNoNFKCBI)
