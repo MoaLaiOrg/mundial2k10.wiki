@@ -1,4 +1,4 @@
-Hoy se lanza a conquistar el mundo Damian, el Ruso Manoff
+Hoy se lanza a conquistar el mundo Damian, el Ruso Manoff  
 Que tal si lo despedimos cantando?
 
 Vamooooo
