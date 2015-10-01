@@ -1,5 +1,5 @@
-Hoy se va a conquistar el mundo Damian, el Ruso Manoff
-Y que tal si lo despedimos cantando?
+Hoy se lanza a conquistar el mundo Damian, el Ruso Manoff
+Que tal si lo despedimos cantando?
 
 Vamooooo
 
