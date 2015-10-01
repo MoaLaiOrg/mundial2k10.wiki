@@ -1,4 +1,4 @@
-Hoy se cohetea conquistar el mundo Damian, el ruso  
+Hoy se cohetea a conquistar el mundo Damian, el ruso  
 El Ruso Manoff  
 Que tal si lo despedimos cantando?
 
