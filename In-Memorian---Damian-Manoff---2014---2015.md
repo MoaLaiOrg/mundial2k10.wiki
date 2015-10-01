@@ -1,6 +1,6 @@
-Hoy se va a conquistar el mundo Damian, tb conocido como el Ruso Manoff
-Vamos a despedirlo cantando
+Hoy se va a conquistar el mundo Damian, el Ruso Manoff
+Y sí, vamos a despedirlo cantando
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+salud !
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/M9BNoNFKCBI/0.jpg)](http://www.youtube.com/watch?v=M9BNoNFKCBI)
